@@ -1,0 +1,9 @@
+Phase 1 - Understanding the Business Problem
+
+Problem : Robinhood(Company) for 6 months ran a campaign of ads under different sectors(Channels)
+
+we need to analyze which Channels and Campaign are worth Reinvesting?
+
+Measure how each paid channel and campaign performed, compare them with unpaid signups, and recommend how to split next half's budget.
+
+

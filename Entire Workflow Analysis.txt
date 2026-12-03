@@ -1,0 +1,198 @@
+Phase 1 - Understanding the Business Problem
+
+Problem : Robinhood(Company) for 6 months ran a campaign of ads under different sectors(Channels)
+
+we need to analyze which Channels and Campaign are worth Reinvesting?
+
+Measure how each paid channel and campaign performed, compare them with unpaid signups, and recommend how to split next half's budget.
+
+
+Phase 2: Identifying Total Spend , Impression, Clicks, Click-through rate and cost per click for each campaign
+
+While conducting research on this topic this was the result
+
+						
+	Row Labels		Total Clicks		Total Impressions	Total Spend	CPC	CTR(%)
+	brand_search		12089				267763		$10,196.99	$0.84	4.51%
+	display_network		7844				6605031		$16,454.66	$2.10	0.12%
+	finance_blogs		7752				706611		$15,392.44	$1.99	1.10%
+	generic_search		22153				898188		$35,939.18	$1.62	2.47%
+	prospecting_video	68085				5662300		$33,915.73	$0.50	1.20%
+	retargeting		17245				1084880		$12,987.22	$0.75	1.59%
+
+
+
+Here CTR and CPC measure advertising efficiency .
+This tells us how effectively campaigns attracts clicks from potential customer
+
+However a cheap click may not indicate a valuable customer . This is why we conduct further analysis in Phase 3 to connect advertising spending to business outcome
+
+
+
+
+[insert screen shot here]
+
+
+Phase 3: Connect spend to outcomes: signups, paying subscribers, cost per signup, cost per paying subscriber and return on ad spend using first-90-day revenue.
+on this this was the outcome :
+
+
+Row Labels  			Total Clicks  Total Impressions  Total Spend	CPC	CTR(%)	Signups	  Paying Subscribers  Revenue	
+brand_search			12089		267763		 $10,196.99	$0.84	4.51%	2177		465	      19470.18	
+display_network			7844		6605031		 $16,454.66	$2.10	0.12%	268		8	      539.88	
+finance_blogs			7752		706611		 $15,392.44	$1.99	1.10%	864		162	      6316.41	
+generic_search			22153		898188		 $35,939.18	$1.62	2.47%	2008		432	      16940.61	
+prospecting_video		68085		5662300		 $33,915.73	$0.50	1.20%	6484		213	      8765.43	
+retargeting			17245		1084880		 $12,987.22	$0.75	1.59%	2465		418	      17411.4	
+
+
+
+
+					
+Row Labels		Cost Per Paying Customer	Cost Per Signup		Conversion	Return on ad
+brand_search			$21.93				$4.68		21.36%		1.91
+display_network			$2,056.83			$61.40		2.99%		0.03
+finance_blogs			$95.02				$17.82		18.75%		0.41
+generic_search			$83.19				$17.90		21.51%		0.47
+prospecting_video		$159.23				$5.23		3.29%		0.26
+retargeting			$31.07				$5.27		16.96%		1.34
+
+
+
+Here we can see that Prospecting video has the lowest CPC(cost per customer) how ever the the conversion and Return on Spend is quite low for it .
+This is a great example of why cheap signup doesnot necessarily mean the best marketing campaign
+
+Something like display network deserves our attention because the number of paying subscribers are very low and it is performing low in every metric 
+
+From every metric Brand_Search and Retargeting seem like the most effective ad campaign
+
+
+
+Although Brand Search and Retargeting individually have ROAS above 1, paid advertising collectively generates only approximately $0.56 in first-90-day revenue for every $1 spent.
+
+This is a very important business observation.
+
+It means your recommendation shouldn't simply be to increase the overall advertising budget. It should be to shift spending away from inefficient campaigns and toward channels that demonstrate stronger returns.
+
+Also, ROAS above 1 doesn't necessarily mean a campaign is profitable. We haven't accounted for operating costs, subscription servicing costs, or profit margins.
+
+
+
+
+[INSERT SS HERE]
+
+
+
+Phase 4: Compare paid campaigns with organic and referral signups on how often signups turn into paying subscribers.
+
+	Row Labels	Total signups	Sum of paying_customer	Sum of revenue_first_90_days	90day_revenue_per_user	Conversion
+	organic	3511	345	14472.8	$4.12	9.83%
+	referral	1063	212	9475.56	$8.91	19.94%
+	Paid	14266	1698	69443.91	$4.87	11.90%
+
+
+
+Stand out observation:
+
+1) Referral have the highest conversion rate and highest 90 day revenue per user.
+2) Paid campaigns generate more signups however the revenue per user and conversion rate is lower
+3) Organic campaigns have the lowest conversion and user revenue however the cost of those campaign are zero so this doesnot effect us 
+
+
+Although paid marketing generates the largest number of signups, referral acquisition produces higher-quality customers. This suggests Robinhood should investigate opportunities to strengthen its referral program alongside optimizing paid advertising.
+
+
+
+
+[insert ss here]
+
+
+
+
+
+
+
+
+[CONTINUE FROM HEREERERERERE]
+
+Phase 5: Look at how performance changed over the six months, and note any campaign that stopped running.
+
+
+
+							
+Sum of spend	Column Labels						
+Row Labels	brand_search	display_network	finance_blogs	generic_search	prospecting_video	retargeting	
+Jan	1752.64	3861.95	2656.81	6160.31	5889.14	2268.04	
+Feb	1580.65	3463.53	2426.75	5609.13	5185.82	2011.84	
+Mar	1731.14	3859.24	2550.33	6010.04	5794.9	2130.09	
+Apr	1669.26	3610.15	2584.92	6028.72	5613.06	2217.68	
+May	1769.1	1659.79	2667.1	6147.49	5655.46	2243.71	
+Jun	1694.2		2506.53	5983.49	5777.35	2115.86	
+							
+Sum of revenue_first_90_days	Column Labels						
+Row Labels		brand_search	display_network	finance_blogs	generic_search	prospecting_video	retargeting
+Jan	3538.14	3348.47	239.97	1329.23	3078.32	969.38	3198.55
+Feb	4198.11	3098.3	79.99	899.52	2888.37	1559.35	2628.84
+Mar	3898.13	3498.46	0	979.3	2878.45	1569.13	2818.44
+Apr	3618.06	3088.45	219.92	1269.29	3128.34	1499.27	2978.56
+May	5487.73	3488.12	0	929.49	2228.68	1509.12	3238.51
+Jun	3208.19	2948.38		909.58	2738.45	1659.18	2548.5
+							
+	ROAS (Revenue Per Ad Spend)						
+Row Labels	brand_search	display_network	finance_blogs	generic_search	prospecting_video	retargeting	
+Jan	$1.91	$0.06	$0.50	$0.50	$0.16	$1.41	
+Feb	$1.96	$0.02	$0.37	$0.51	$0.30	$1.31	
+Mar	$2.02	$0.00	$0.38	$0.48	$0.27	$1.32	
+Apr	$1.85	$0.06	$0.49	$0.52	$0.27	$1.34	
+May	$1.97	$0.00	$0.35	$0.36	$0.27	$1.44	
+Jun	$1.74	#DIV/0!	$0.36	$0.46	$0.29	$1.20	
+
+
+
+Phase 6: Explain which metric you would use to judge channels, and why that choice changes the ranking.
+
+I choose Roas(Return on ad spend to choose the ranking with 5% allocated for each campaign and 70% is from the ROAS for each campaign
+
+
+
+
+Among all the metrices ROAS (Return on ad spend) gives the clearest explanation on which ad customer are attracted by .and it explains a lot of other metrices like CTR , CPP , Cost per signup as well so roas seemed like the most favourable metric to judge the budget split
+
+Phase 7:
+
+
+Recommend a budget split for the next six months and describe the risks of your plan.
+
+Budget For next 6 months lets reserve 5% per campaign  then distribute remaining 70% in proportion to historical campaign ROAS.
+Allocation = 5% + 70% * (campaign_ROAS_i / sum_of campaign_ROAS)
+
+Which gives us the budget split of
+
+Brand search : 35.22%
+Retargeting : 26.22%
+Generic Search : 12.46%
+Finance blogs : 11.49%
+Prospecting video : 9.09%
+Display network : 5.52%
+
+Risk of the method:
+
+While being the best available method ROAS is not perfect because it gives us the return on ad spend and some campaigns with little Spend may have higher ROAS compared to others with higher spend .
+
+Some campigns like Display has only 8 paying users so its results are noisy 
+
+etc
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
